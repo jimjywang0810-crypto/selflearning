@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 遊戲</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="xu-alan.png">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body>
+
+    <h1>2048 <img src="xu-alan.png" id = "logo" alt="Logo"> <span class="material-symbols-outlined text-secondary-container" style="font-size: 40px;">thumb_up</span></h1>
+
+    <div id="score">
+        分數：<span id="scoreValue">0</span>
+        目標：<span id="goalValue">2048</span>
+    </div>
+
+    <div id="board">
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+    </div>
+
+    <p id="message"></p>
+
+    <button id="restart">重新開始</button>
+    <div id = "tools">
+        <div class="backgroundcolor">
+            <p class="tool-label">背景顏色</p>
+            <div class = "color-container">
+                <div class = "colors" id = "b1">紅</div>
+                <div class = "colors" id = "b2">藍</div>
+                <div class = "colors" id = "b3">綠</div>
+                <div class = "colors" id = "b4">黃</div>
+                <div class = "colors" id = "b5">紫</div>
+                <div class = "colors" id = "b6">橙</div>
+                <div class = "colors" id = "b7">粉</div>
+                <div class = "colors" id = "b8">預設</div>
+            </div>
+        </div>
+        <div class="goal-settings">
+            <p class="tool-label">目標分數</p>
+            <div class = "goal-container">
+                <div class = "goals" id = "goal-32">32</div>
+                <div class = "goals" id = "goal-64">64</div>
+                <div class = "goals" id = "goal-128">128</div>
+                <div class = "goals" id = "goal-256">256</div>
+                <div class = "goals" id = "goal-512">512</div>
+                <div class = "goals" id = "goal-1024">1024</div>
+                <div class = "goals" id = "goal-2048">2048</div>
+                <div class = "goals" id = "goal-4096">4096</div>
+                
+            </div>
+            <div class = "goals" id = "goal-custom">自訂</div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

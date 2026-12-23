@@ -1,0 +1,263 @@
+
+body {
+    background-color: #faf8ef;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 60px;
+    color: #776e65;
+    margin-bottom: 10px;
+}
+
+#score {
+    font-size: 24px;
+    font-weight: bold;
+    color: #776e65;
+    margin: 15px;
+}
+
+#logo {
+    width: 40px;
+    height: auto;
+    margin-top: 20px;
+}
+
+#board {
+    width: 320px;
+    height: 320px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vw - 32px);
+    background-color: #bbada0;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 8px;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    margin: 20px auto;
+}
+
+.cell {
+    background-color: #cdc1b4;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 30px;
+    font-weight: bold;
+    color: #776e65;
+}
+
+button {
+    background-color: #8f7a66;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #776452;
+}
+
+#message {
+    min-height: 28px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #8f7a66;
+}
+
+.tile-2 {
+    background-color: #eee4da;
+}
+
+.tile-4 {
+    background-color: #ede0c8;
+}
+
+.tile-8 {
+    background-color: #f2b179;
+    color: white;
+}
+
+.tile-16 {
+    background-color: #f59563;
+    color: white;
+}
+
+.tile-32 {
+    background-color: #f67c5f;
+    color: white;
+}
+
+.tile-64 {
+    background-color: #f65e3b;
+    color: white;
+}
+
+.tile-128 {
+    background-color: #edcf72;
+    color: white;
+}
+
+.tile-256 {
+    background-color: #edcc61;
+    color: white;
+}
+
+.tile-512 {
+    background-color: #edc850;
+    color: white;
+}
+
+.tile-1024 {
+    background-color: #edc53f;
+    color: white;
+}
+
+.tile-2048 {
+    background-color: #edc22e;
+    color: white;
+}
+
+#tools {
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.tool-label {
+    font-size: 25px;
+    margin-bottom: 5px;
+    color: #776e65;
+}
+
+.backgroundcolor {
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.color-container {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 3px;
+}
+
+.colors {
+    color : rgb(255, 255, 255);
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    user-select: none;
+    width: 60px;
+    height: 30px;
+}
+
+#b1 {
+    background-color: #ff4d4d;
+}
+
+#b2 {
+    background-color: #4d4dff;
+}
+
+#b3 {
+    background-color: #4dff4d;
+}
+
+#b4 {
+    background-color: #ffff4d;
+}
+
+#b5 {
+    background-color: #ffb84d;
+}
+#b6 {
+    background-color: #b84dff;
+}
+
+#b7 {
+    background-color: #ff4db8;
+}
+
+#b8 {
+    background-color: #00b7ff;
+}
+
+.goal-settings {
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.goal-container {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 3px;
+}
+
+.goals {
+    color : rgb(255, 255, 255);
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    user-select: none;
+    width: 60px;
+}
+
+#goal-32 {
+    background-color: #eee4da;
+}
+
+#goal-64 {
+    background-color: #ede0c8;
+}
+
+#goal-128 {
+    background-color: #f2b179;
+}
+
+#goal-256 {
+    background-color: #f59563;
+}
+
+#goal-512 {
+    background-color: #f67c5f;
+}
+
+#goal-1024 {
+    background-color: #f65e3b;
+}
+
+#goal-2048 {
+    background-color: #edcf72;
+}
+
+#goal-4096 {
+    background-color: #edcc61;
+}
+
+#goal-custom {
+    background-color: #edc850;
+    width: 134px;
+}
